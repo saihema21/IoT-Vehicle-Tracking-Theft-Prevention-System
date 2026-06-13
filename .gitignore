@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+data/vehicle_log.csv
+outputs/report.pdf
